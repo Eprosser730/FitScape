@@ -7,7 +7,7 @@ name: fitscape
 services:
   db:
     # Pinned on purpose: bump deliberately in a PR, after a backup. See docs/runbooks/homelab.md.
-    image: postgres:17.11-trixie
+    image: postgres:17.12-trixie
     restart: unless-stopped
     # Log every connection, so brute-force attempts show up in `docker compose logs db`.
     command: ["postgres", "-c", "log_connections=on", "-c", "log_disconnections=on"]
